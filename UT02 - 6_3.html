@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de display</title>
+    <style>
+        .contenedor {
+            background: #f0f0f0;
+            padding: 20px;
+            margin: 20px;
+            border: 2px solid #ccc;
+        }
+
+        .item {
+            background: #b3d9ff;
+            padding: 10px;
+            margin: 5px;
+            border: 2px solid #0066cc;
+        }
+
+        .block {
+            display: block;
+            background: #ffc9c9;
+        }
+
+        .inline {
+            display: inline;
+            background: #c9ffc9;
+        }
+
+        .inline-block {
+            display: inline-block;
+            width: 120px;
+            height: 40px;
+            background: #ffe7a1;
+        }
+
+        .flex {
+            display: flex;
+            gap: 10px;
+            background: #ddd;
+            padding: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            background: #e6ccff;
+            padding: 10px;
+        }
+
+        .none {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Demostración de valores display</h1>
+
+    <h2>display: block</h2>
+    <div class="block item">Bloque 1</div>
+    <div class="block item">Bloque 2 (ocupa toda la línea)</div>
+
+    <h2>display: inline</h2>
+    <div class="inline item">Inline 1</div>
+    <div class="inline item">Inline 2</div>
+    <div class="inline item">Inline 3 (van seguidos)</div>
+
+    <h2>display: inline-block</h2>
+    <div class="inline-block item">Inline-block 1</div>
+    <div class="inline-block item">Inline-block 2</div>
+    <div class="inline-block item">Inline-block 3</div>
+
+    <h2>display: flex</h2>
+    <div class="flex">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h2>display: grid</h2>
+    <div class="grid">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+
+    <h2>display: none</h2>
+    <p>El siguiente elemento NO se verá:</p>
+    <div class="none item">Soy invisible</div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+html {
+    font-size: 16px;
+}
+
+.caja-ejemplo {
+    /* Medidas básicas */
+    width: 40%;        /* Ancho relativo al contenedor */
+    height: 20vh;      /* Alto relativo al alto de la ventana */
+
+    /* Margen exterior */
+    margin-top: 2rem;
+    margin-right: 1rem;
+    margin-bottom: 2rem;
+    margin-left: 1rem;
+
+    /* Margen interior (padding) */
+    padding-top: 1.2rem;
+    padding-right: 1.5rem;
+    padding-bottom: 1.2rem;
+    padding-left: 1.5rem;
+
+    /* Borde */
+    border-width: 0.3rem;
+    border-style: solid;
+    border-color: #4b8df8;
+    border-radius: 0.6rem;
+
+    /* Contorno (outline) */
+    outline-width: 0.25rem;
+    outline-style: dashed;
+    outline-color: #f87e4b;
+
+    /* Fondo */
+    background-color: #053361;
+}
+
+/* 
+width → % para que se adapte al ancho del contenedor.
+
+height → vh para adaptarlo a la altura de la ventana.
+margin, padding, border-width, border-radius, outline-width → rem para que escalen según el tamaño de fuente base.
+
+*/
+

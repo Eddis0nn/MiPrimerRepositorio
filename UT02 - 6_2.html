@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bloque vs Inline</title>
+    <style>
+        /* Caja en bloque */
+        .bloque {
+            display: block;
+            background: lightblue;
+            margin: 10px 0;
+            padding: 10px;
+            border: 2px solid blue;
+            width: 200px;   /* Se aplica */
+            height: 50px;   /* Se aplica */
+        }
+
+        /* Caja en línea */
+        .inline {
+            display: inline;
+            background: lightgreen;
+            margin: 10px;           /* Margen vertical no desplaza */
+            padding: 5px;
+            border: 2px solid green;
+            width: 200px;   /* Ignorado */
+            height: 50px;   /* Ignorado */
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Caja en bloque</h2>
+    <div class="bloque">Soy un bloque</div>
+    <div class="bloque">Otro bloque</div>
+
+    <h2>Caja en línea</h2>
+    <div class="inline">Soy inline</div>
+    <div class="inline">Otro inline</div>
+
+</body>
+</html>
